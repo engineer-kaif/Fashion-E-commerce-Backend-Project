@@ -1,9 +1,9 @@
  <%- include('./partials/header') %>
 
-   <% if(error){ %>
+   <% if(error.length>0){ %>
     <div class="absolute top-5 left-1/2 -translate-x-1/2 -translate-y-1/2 p-3 rounded-md bg-red-500">
         <span class="text-white">
-            <%= error %>
+            <%= error [0]%>
         </span>
     </div>
     <% } %>
@@ -46,4 +46,4 @@
             <div class="flex gap-5">
 </div>
             <%- include('./partials/footer') %> 
-            
+           
