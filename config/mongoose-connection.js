@@ -1,8 +1,7 @@
 const mongoose=require('mongoose')
-// const dbgr=require('debug')("development:mongoose")
  const config=require('config')
 
-mongoose.connect(`${config.get("MONGODB_URI")}/myDB`)
+mongoose.connect(`${config.get("MONGODB_URI")}myDB`)
 .then(function(){
     console.log("connected");
     
@@ -11,3 +10,8 @@ mongoose.connect(`${config.get("MONGODB_URI")}/myDB`)
     console.log(err);
 })
 module.exports=mongoose.Connection
+
+
+
+
+
