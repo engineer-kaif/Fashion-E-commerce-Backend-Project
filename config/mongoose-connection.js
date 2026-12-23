@@ -1,7 +1,7 @@
 const mongoose=require('mongoose')
  const config=require('config')
 
-mongoose.connect(`${config.get("MONGODB_URI")}myDB`)
+mongoose.connect(`${config.get("MONGODB_URI")}`)
 .then(function(){
     console.log("connected");
     
